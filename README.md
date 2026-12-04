@@ -1,6 +1,6 @@
 # ¡Hola! 👋 Soy Andy Leon
 
-Desarrollador backend enfocado en la construcción de APIs, microservicios y soluciones basadas en eventos. Trabajo principalmente con **Java, Spring Boot, Kafka, Docker y NestJS**, y me interesa crear sistemas escalables, mantenibles y orientados a resolver problemas reales.
+Desarrollador software enfocado en la construcción de APIs, microservicios y soluciones basadas en eventos. Trabajo principalmente con **Java, Spring Boot, Kafka, Docker, python, AWS, Azure y NestJS**, y me interesa crear sistemas escalables, mantenibles y orientados a resolver problemas reales.
 
 ## 🚀 Proyectos destacados
 
